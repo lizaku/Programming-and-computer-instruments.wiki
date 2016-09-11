@@ -84,9 +84,14 @@
 XHTML ― язык, основанный на тэгах HTML и правилах XML
 
 ### отличия от HTML: 
-* <br> → <br />
-* <font size=3> → <font size="3">
-* <B> → <b>
+* <br> --> <br />
+* <font size=3> --> <font size="3">
+* <B> --> <b>
 
 ## Задание
 Здесь будет задание
+
+
+***
+
+# Bootstrap
