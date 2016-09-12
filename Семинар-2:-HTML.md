@@ -110,3 +110,8 @@ XHTML ― язык, основанный на тэгах HTML и правила�
 
 ## Задание (оно же домашнее)
 Создать свою личную страницу с именем, фотографией, данными о вас. Можно ориентироваться на [пример](https://github.com/ElizavetaKuzmenko/Programming-and-computer-instruments/blob/master/example_webpage.html).
+
+# Полезные ссылки
+* [начальный курс HTML](http://htmldog.com/guides/html/beginner/)
+* [начальный курс HTML на русском](http://www.site-do.ru/html/)
+* [объяснение сеточной системы Bootstrap](http://ktonanovenkogo.ru/html/bootstrap/setochnaya-sistema-bootstrap-3-primer-raboty-chast-2.html)
