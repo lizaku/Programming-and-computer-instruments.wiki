@@ -2,6 +2,8 @@
 
 <http://aranea.juls.savba.sk/>
 
+<https://docs.google.com/document/d/1DEzUg6ugAJB6lVk-CplARI6w3qBBqK-UPWRdRPPiURM/edit>
+
 Aranea Web Corpora - семейство сравнимых веб-корпусов. Есть для большого количества языков:
 * Anglicum  - английский (Anglicum Africanum - африканский английский, Anglicum Asiaticum - азиатский английский)
 * Bohemicum - чешский
