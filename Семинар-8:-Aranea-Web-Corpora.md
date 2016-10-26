@@ -4,8 +4,6 @@
 
 Задание для семинара: <https://docs.google.com/document/d/1DEzUg6ugAJB6lVk-CplARI6w3qBBqK-UPWRdRPPiURM/edit>
 
-Форма для ответов: <https://docs.google.com/forms/d/e/1FAIpQLSfuIjyFW2SkNOIvT_pgxaZ07Ip327gShRBfu66Ck2fJdtwFpw/viewform>
-
 Aranea Web Corpora - семейство сравнимых веб-корпусов. Есть для большого количества языков:
 * Anglicum  - английский (Anglicum Africanum - африканский английский, Anglicum Asiaticum - азиатский английский)
 * Bohemicum - чешский
