@@ -1,4 +1,4 @@
-# AntConc -- корпусный мессенджер
+# AntConc -- корпусный менеджер
 
 * [Страница программы](http://www.laurenceanthony.net/software/antconc/), где её можно скачать и посмотреть инструкции
 * [Мануал](http://www.laurenceanthony.net/software/antconc/resources/help_AntConc321_english.pdf) (на английском)
