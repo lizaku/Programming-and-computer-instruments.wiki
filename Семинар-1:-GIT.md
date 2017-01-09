@@ -76,3 +76,4 @@ alt="commits vizual" width="240" height="180" border="10" /></a>
 ## Также можно посмотреть...
 * [Очень хороший курс](https://geekbrains.ru/courses/66) по работе с git. Будете знать всё и даже гораздо больше.
 * [Обучающая компьютерная игра](https://www.git-game.com/), которая поможет приобрести хорошие навыки в работе с git через консоль.
+* [Малоизвестные команды git](https://habrahabr.ru/company/mailru/blog/318508/).
