@@ -114,7 +114,12 @@ XHTML ― язык, основанный на тэгах HTML и правила�
 * Если вам нужно получить в результате три равные по размеру колонки, то нужно разделить 12 (размерность сетки в Bootstrap) на 3 (требуемое число колонок). Значит для каждого html-элемента внутри ряда нужно будет прописать одинаковые классы — `<div class="col-xs-4">`. Если нужны колонки не равной ширины, то нужно будет просто соблюсти условие, при котором цифры после `col-xs-` во всех трех классах в сумме должны составлять 12 (например, 2-4-6).
 
 ## Задание (оно же домашнее)
-Создать свою личную страницу с именем, фотографией, данными о вас. Можно ориентироваться на [пример](https://github.com/ElizavetaKuzmenko/Programming-and-computer-instruments/blob/master/example_webpage.html).
+Создать свою личную страницу с именем, фотографией, данными о вас. Можно ориентироваться на [пример](https://github.com/ElizavetaKuzmenko/Programming-and-computer-instruments/blob/master/example_webpage.html). В результате нужно сделать так, чтобы страница отображалась на [Github Pages](https://pages.github.com/).
+
+### Как разместить страницу на Github Pages
+* [Обучающее видео 1](https://www.youtube.com/watch?v=_Ye2_Gb_yVY)
+* [Обучающее видео 2](https://www.youtube.com/watch?v=wejKNgXaie8)
+* [Обучающее видео 3](https://www.youtube.com/watch?v=yX1W5B7V7Ec)
 
 # Полезные ссылки
 * [начальный курс HTML](http://htmldog.com/guides/html/beginner/)
