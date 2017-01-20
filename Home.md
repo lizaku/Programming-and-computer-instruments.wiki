@@ -17,7 +17,7 @@
 *Практическое занятие*: Работа с системой контроля версий git. <br>
 *Д.З.*: завести github и записать ссылку на репозиторий [сюда](https://goo.gl/forms/m24dN2hTQwQdtkuC3). К следующему семинару вспомнить / познакомиться с основами HTML ([здесь](https://bradentonwebsitedesign.com/NotePad_Tutorials/FirstWebPage.htm) или более подробно).
 2. **13.09.2016 вт** <br> 
-*Практическое занятие*: работа с  HTML/XML. <br>[
+*Практическое занятие*: работа с  HTML/XML. <br>
 Д.З.: [личная страничка в HTML](https://github.com/ElizavetaKuzmenko/Programming-and-computer-instruments/wiki/%D0%A1%D0%B5%D0%BC%D0%B8%D0%BD%D0%B0%D1%80-2:-HTML#%D0%97%D0%B0%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BE%D0%BD%D0%BE-%D0%B6%D0%B5-%D0%B4%D0%BE%D0%BC%D0%B0%D1%88%D0%BD%D0%B5%D0%B5). 
 3. **15.09.2016 чт** <br>
 *Практическое занятие*: Национальный корпус русского языка - 1. <br>
@@ -38,7 +38,7 @@
 *Практическое занятие*: Программирование. 
 10. **18.10.2016 вт**<br>
 *Практическое занятие*: Корпус Arraneum. Коллокации. Совместная встречаемость. <br>
-*Д.З.*: практикум по Arraneum, один пункт [отсюда](https://docs.google.com/document/d/1DEzUg6ugAJB6lVk-CplARI6w3qBBqK-UPWRdRPPiURM/edit). 
+*Д.З.*: практикум по Arraneum, один пункт [отсюда](https://docs.google.com/document/d/1DEzUg6ugAJB6lVk-CplARI6w3qBBqK-UPWRdRPPiURM/edit). <br>
 +. **на сессии**<br>
 [Проект](https://github.com/ElizavetaKuzmenko/Programming-and-computer-instruments/wiki/%D0%AD%D0%BA%D0%B7%D0%B0%D0%BC%D0%B5%D0%BD%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D0%BE%D0%B5-%D0%B7%D0%B0%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5) и его защита на экзамене. (УРА!)
 
